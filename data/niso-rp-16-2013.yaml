@@ -1,0 +1,50 @@
+---
+id: NISORP162013
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'NISO RP-16-2013, PIE-J: The Presentation and Identification of E-Journals'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-16-2013
+- type: src
+  content: https://www.niso.org/publications/rp-16-2013-pie-j
+docidentifier:
+- content: NISO RP-16-2013
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-16-2013
+  type: DOI
+date:
+- type: published
+  at: '2013'
+- type: approved
+  at: '2013-03-25'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: PIE-J Working Group
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

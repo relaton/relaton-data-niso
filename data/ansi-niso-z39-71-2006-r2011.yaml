@@ -1,0 +1,50 @@
+---
+id: ANSINISOZ39712006R2011
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/NISO Z39.71-2006 (R2011), Holdings Statements for Bibliographic Items
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/ansi.niso.z39.71-2006r2011
+- type: src
+  content: https://www.niso.org/publications/z3971-2006-r2011
+docidentifier:
+- content: ANSI/NISO Z39.71-2006 (R2011)
+  type: ANSI/NISO
+  primary: true
+- content: 10.3789/ansi.niso.z39.71-2006r2011
+  type: DOI
+date:
+- type: published
+  at: '2006'
+- type: approved
+  at: '2011-06-23'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: National Information Standards Organization
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

@@ -1,0 +1,55 @@
+= relaton-data-niso
+
+Bibliographic data of National Information Standards Organization (NISO)
+publications in Relaton YAML format, for the `Relaton::Niso` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+NISO deposits each publication with a DOI at Crossref (prefix `10.3789`, type
+`standard`): the NISO Recommended Practice (RP) and Technical Report (TR)
+series, and the joint ANSI/NISO Z39 designations, including affirmation and
+supersession marks. The crawler reads the public Crossref REST API:
+
+  https://api.crossref.org/prefixes/10.3789/works?filter=type:standard
+
+with cursor paging (one request, no credentials; about 86 publications).
+
+Only factual bibliographic metadata is copied: designation, title, dates,
+publisher, author organization, place and source URLs. No abstract is stored,
+and no fetch date is written into the records.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document for each NISO publication
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Identifier`) index,
+  holding `Pubid::Niso` rows for RP/TR and `Pubid::Ansi` rows for joint
+  ANSI/NISO designations
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-niso/. `Relaton::Niso::Bibliography`
+searches it and reads documents from
+`https://raw.githubusercontent.com/relaton/relaton-data-niso/v2/data/`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec ruby crawler.rb     # crawl Crossref prefix 10.3789
+bundle exec ruby check_data.rb  # round-trip check of data/*.yaml
+----
+
+`crawler.rb` deletes the old `index-v*` files first and runs the fetcher in
+prune mode. Prune mode deletes the files of withdrawn publications, but only
+when the crawl wrote at least 90% of the existing corpus. A crawl that stops
+early keeps `data/` as it was.
+
+The daily `Crawler` workflow runs `crawler.rb`, records `provenance.json`,
+and commits the result. `Deploy` then publishes the Pages index.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas). Do not edit them
+here: change the templates in `support/cimas-config/gh-actions/`.

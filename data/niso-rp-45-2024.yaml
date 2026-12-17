@@ -1,0 +1,52 @@
+---
+id: NISORP452024
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: NISO RP-45-2024, Communication of Retractions, Removals, and Expressions
+    of Concern (CREC)
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-45-2024
+- type: src
+  content: https://www.niso.org/publications/rp-45-2024-crec
+docidentifier:
+- content: NISO RP-45-2024
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-45-2024
+  type: DOI
+date:
+- type: published
+  at: '2024'
+- type: approved
+  at: '2024-06-27'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO Communication of Retractions, Removals, and Expressions of Concern  Working
+        Group
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

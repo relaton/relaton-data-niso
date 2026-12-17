@@ -1,0 +1,50 @@
+---
+id: NISORP92014
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'NISO RP-9-2014, KBART: Knowledge Bases and Related Tools Recommended Practice'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-9-2014
+- type: src
+  content: https://www.niso.org/publications/rp-9-2014-kbart
+docidentifier:
+- content: NISO RP-9-2014
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-9-2014
+  type: DOI
+date:
+- type: published
+  at: '2014'
+- type: approved
+  at: '2014-03-27'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Knowledge Bases and Related Tools Working Group
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

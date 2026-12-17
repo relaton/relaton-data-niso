@@ -1,0 +1,51 @@
+---
+id: ANSINISOZ39182005R2010
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/NISO Z39.18-2005 (R2010), Scientific and Technical Reports - Preparation,
+    Presentation, and Preservation
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/ansi.niso.z39.18-2005r2010
+- type: src
+  content: https://www.niso.org/publications/z39.18-2005-r2010
+docidentifier:
+- content: ANSI/NISO Z39.18-2005 (R2010)
+  type: ANSI/NISO
+  primary: true
+- content: 10.3789/ansi.niso.z39.18-2005r2010
+  type: DOI
+date:
+- type: published
+  at: '2005'
+- type: approved
+  at: '2010-05-13'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: National Information Standards Organization
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

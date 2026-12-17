@@ -1,0 +1,50 @@
+---
+id: NISORP252016
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: NISO RP-25-2016, Outputs of the NISO Alternative Assessment Metrics Project
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-25-2016
+- type: src
+  content: https://www.niso.org/publications/rp-25-2016-altmetrics
+docidentifier:
+- content: NISO RP-25-2016
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-25-2016
+  type: DOI
+date:
+- type: published
+  at: '2016'
+- type: approved
+  at: '2016-09-14'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO Alternative Assessment Metrics Project Working Group
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

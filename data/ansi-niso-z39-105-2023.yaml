@@ -1,0 +1,50 @@
+---
+id: ANSINISOZ391052023
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/NISO Z39.105-2023, Content Profile Linked Document
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/ansi.niso.z39.105-2023
+- type: src
+  content: https://www.niso.org/publications/z39105-2023-cpld
+docidentifier:
+- content: ANSI/NISO Z39.105-2023
+  type: ANSI/NISO
+  primary: true
+- content: 10.3789/ansi.niso.z39.105-2023
+  type: DOI
+date:
+- type: published
+  at: '2023'
+- type: approved
+  at: '2023-12-12'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO Content Profile Linked Document Working Group
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

@@ -1,0 +1,51 @@
+---
+id: NISORP192020
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'NISO RP-19-2020, Open Discovery Initiative: Promoting Transparency in
+    Discovery'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-19-2020
+- type: src
+  content: https://www.niso.org/publications/rp-19-2020-odi
+docidentifier:
+- content: NISO RP-19-2020
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-19-2020
+  type: DOI
+date:
+- type: published
+  at: '2020'
+- type: approved
+  at: '2020-06-24'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Open Discovery Initiative Standing Committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

@@ -1,0 +1,50 @@
+---
+id: ANSINISOZ3921994R2016
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/NISO Z39.2-1994 (R2016), Information Interchange Format
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/ansi.niso.z39.2-1994r2016
+- type: src
+  content: https://www.niso.org/publications/ansiniso-z392-1994-r2016
+docidentifier:
+- content: ANSI/NISO Z39.2-1994 (R2016)
+  type: ANSI/NISO
+  primary: true
+- content: 10.3789/ansi.niso.z39.2-1994r2016
+  type: DOI
+date:
+- type: published
+  at: '1994'
+- type: approved
+  at: '2016-03-24'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: National Information Standards Organization
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

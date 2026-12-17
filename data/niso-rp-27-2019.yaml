@@ -1,0 +1,52 @@
+---
+id: NISORP272019
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'NISO RP-27-2019, Recommended Practices for Improved Access to Institutionally-Provided
+    Information Resources: Results from the Resource Access in the 21st Century (RA21)
+    Project'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-27-2019
+- type: src
+  content: https://www.niso.org/publications/rp-27-2019-ra21
+docidentifier:
+- content: NISO RP-27-2019
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-27-2019
+  type: DOI
+date:
+- type: published
+  at: '2019'
+- type: approved
+  at: '2019-07-21'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO/STM RA21 Initiative Participants
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

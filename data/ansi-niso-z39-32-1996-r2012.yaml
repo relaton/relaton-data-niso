@@ -1,0 +1,50 @@
+---
+id: ANSINISOZ39321996R2012
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/NISO Z39.32-1996 (R2012), Information on Microfiche Headers
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/ansi.niso.z39.32-1996r2012
+- type: src
+  content: https://www.niso.org/publications/ansiniso-z3932-1996-r2012-information-microfiche-headers
+docidentifier:
+- content: ANSI/NISO Z39.32-1996 (R2012)
+  type: ANSI/NISO
+  primary: true
+- content: 10.3789/ansi.niso.z39.32-1996r2012
+  type: DOI
+date:
+- type: published
+  at: '1996'
+- type: approved
+  at: '2012-02-22'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: National Information Standards Organization
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

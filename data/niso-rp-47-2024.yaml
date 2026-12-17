@@ -1,0 +1,50 @@
+---
+id: NISORP472024
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: NISO JATS4R Accessibility v1.0
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-47-2024
+- type: src
+  content: https://niso.org/publications/rp-47-2024-jats4r-accessibility-v1.0
+docidentifier:
+- content: NISO RP-47-2024
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-47-2024
+  type: DOI
+date:
+- type: published
+  at: '2024'
+- type: approved
+  at: '2024-03-08'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO JATS4R Working Group, Accessibility Subgroup
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

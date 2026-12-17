@@ -1,0 +1,50 @@
+---
+id: NISORP242015
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: NISO RP-24-2015, Transfer Code of Practice Version 3.0
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.3789/niso-rp-24-2015
+- type: src
+  content: https://www.niso.org/publications/rp-24-2015-transfer
+docidentifier:
+- content: NISO RP-24-2015
+  type: NISO
+  primary: true
+- content: 10.3789/niso-rp-24-2015
+  type: DOI
+date:
+- type: published
+  at: '2015'
+- type: approved
+  at: '2014-03-01'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: NISO Transfer Working Group and UKSG
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: NISO
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: National Information Standards Organization
+    abbreviation:
+      content: NISO
+place:
+- city: Baltimore
+  region:
+  - content: MD
+ext:
+  doctype:
+    content: standard
+  flavor: niso

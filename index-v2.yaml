@@ -1,0 +1,664 @@
+---
+- :id:
+    _type: pubid:niso:rp
+    number: '01'
+    year: '2005'
+    year_first: true
+  :file: data/niso-rp-2005-01.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '01'
+    year: '2006'
+    year_first: true
+  :file: data/niso-rp-2006-01.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '02'
+    year: '2005'
+    year_first: true
+  :file: data/niso-rp-2005-02.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '02'
+    year: '2006'
+    year_first: true
+  :file: data/niso-rp-2006-02.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '03'
+    year: '2005'
+    year_first: true
+  :file: data/niso-rp-2005-03.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '10'
+    year: '2010'
+  :file: data/niso-rp-10-2010.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '11'
+    year: '2011'
+  :file: data/niso-rp-11-2011.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '14'
+    year: '2014'
+  :file: data/niso-rp-14-2014.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '15'
+    year: '2013'
+  :file: data/niso-rp-15-2013.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '16'
+    year: '2013'
+  :file: data/niso-rp-16-2013.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '17'
+    year: '2013'
+  :file: data/niso-rp-17-2013.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '19'
+    year: '2020'
+  :file: data/niso-rp-19-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '19'
+    year: '2014'
+  :file: data/niso-rp-19-2014.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '20'
+    year: '2014'
+  :file: data/niso-rp-20-2014.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '21'
+    year: '2013'
+  :file: data/niso-rp-21-2013.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '22'
+    year: '2015'
+  :file: data/niso-rp-22-2015.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '23'
+    year: '2015'
+  :file: data/niso-rp-23-2015.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '24'
+    year: '2015'
+  :file: data/niso-rp-24-2015.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '24'
+    year: '2026'
+  :file: data/niso-rp-24-2026.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '24'
+    year: '2019'
+  :file: data/niso-rp-24-2019.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '25'
+    year: '2016'
+  :file: data/niso-rp-25-2016.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '27'
+    year: '2019'
+  :file: data/niso-rp-27-2019.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '29'
+    year: '2022'
+  :file: data/niso-rp-29-2022.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '30'
+    year: '2023'
+  :file: data/niso-rp-30-2023.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '30'
+    year: '2020'
+  :file: data/niso-rp-30-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '31'
+    year: '2021'
+  :file: data/niso-rp-31-2021.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '32'
+    year: '2019'
+  :file: data/niso-rp-32-2019.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '33'
+    year: '2020'
+  :file: data/niso-rp-33-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '34'
+    year: '2020'
+  :file: data/niso-rp-34-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '35'
+    year: '2020'
+  :file: data/niso-rp-35-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '36'
+    year: '2020'
+  :file: data/niso-rp-36-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '37'
+    year: '2020'
+  :file: data/niso-rp-37-2020.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '37'
+    year: '2021'
+  :file: data/niso-rp-37-2021.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '38'
+    year: '2021'
+  :file: data/niso-rp-38-2021.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '39'
+    year: '2021'
+  :file: data/niso-rp-39-2021.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '40'
+    year: '2021'
+  :file: data/niso-rp-40-2021.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '41'
+    year: '2023'
+  :file: data/niso-rp-41-2023.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '42'
+    year: '2022'
+  :file: data/niso-rp-42-2022.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '43'
+    year: '2022'
+  :file: data/niso-rp-43-2022.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '45'
+    year: '2024'
+  :file: data/niso-rp-45-2024.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '46'
+    year: '2026'
+  :file: data/niso-rp-46-2026.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '47'
+    year: '2024'
+  :file: data/niso-rp-47-2024.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '48'
+    year: '2024'
+  :file: data/niso-rp-48-2024.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '6'
+    year: '2012'
+  :file: data/niso-rp-6-2012.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '7'
+    year: '2012'
+  :file: data/niso-rp-7-2012.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '8'
+    year: '2008'
+  :file: data/niso-rp-8-2008.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '8'
+    year: '2026'
+  :file: data/niso-rp-8-2026.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '9'
+    year: '2014'
+  :file: data/niso-rp-9-2014.yaml
+- :id:
+    _type: pubid:niso:rp
+    number: '9'
+    year: '2026'
+  :file: data/niso-rp-9-2026.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.102
+    year: '2017'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-102-2017.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.102
+    year: '2022'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-102-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.104
+    year: '2022'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-104-2022.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.105
+    year: '2023'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-105-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.106
+    year: '2023'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-106-2023.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.14
+    year: '1997'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2015'
+  :file: data/ansi-niso-z39-14-1997-r2015.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.18
+    year: '2005'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-18-2005-r2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.19
+    year: '2005'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-19-2005-r2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.2
+    year: '1994'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2016'
+  :file: data/ansi-niso-z39-2-1994-r2016.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.23
+    year: '1997'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: S
+    affirmation_year: '2015'
+  :file: data/ansi-niso-z39-23-1997-s2015.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.29
+    year: '2005'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-29-2005-r2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.32
+    year: '1996'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2012'
+  :file: data/ansi-niso-z39-32-1996-r2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.4
+    year: '2021'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-4-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.41
+    year: '1997'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: S
+    affirmation_year: '2015'
+  :file: data/ansi-niso-z39-41-1997-s2015.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.43
+    year: '1993'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2017'
+  :file: data/ansi-niso-z39-43-1993-r2017.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.48
+    year: '1992'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2009'
+  :file: data/ansi-niso-z39-48-1992-r2009.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.50
+    year: '2003'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: S
+    affirmation_year: '2014'
+  :file: data/ansi-niso-z39-50-2003-s2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.53
+    year: '2001'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-53-2001.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.7
+    year: '2013'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-7-2013.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.71
+    year: '2006'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2011'
+  :file: data/ansi-niso-z39-71-2006-r2011.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.73
+    year: '1994'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2012'
+  :file: data/ansi-niso-z39-73-1994-r2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.74
+    year: '1996'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2012'
+  :file: data/ansi-niso-z39-74-1996-r2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.78
+    year: '2000'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    - body: LBC
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2018'
+  :file: data/ansi-niso-lbc-z39-78-2000-r2018.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.78
+    year: '2000'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-78-2000-r2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.83
+    part: '2'
+    year: '2012'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-83-2-2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.83
+    part: '1'
+    year: '2012'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-83-1-2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.85
+    year: '2012'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-85-2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.86
+    year: '2005'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2012'
+  :file: data/ansi-niso-z39-86-2005-r2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.87
+    year: '2006'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2017'
+  :file: data/ansi-niso-z39-87-2006-r2017.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.88
+    year: '2004'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: R
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-88-2004-r2010.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.89
+    year: '2003'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+    affirmation_kind: S
+    affirmation_year: '2014'
+  :file: data/ansi-niso-z39-89-2003-s2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.93
+    year: '2014'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-93-2014.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.96
+    year: '2024'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-96-2024.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.96
+    year: '2019'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-96-2019.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.96
+    year: '2021'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-96-2021.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.98
+    year: '2012'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-98-2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.99
+    year: '2017'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-99-2017.yaml
