@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "index": "index-v2",
+  "sha256": "94aa6cefa841b1cc25d57b7b192854c08cd5b7bbdc0114748c411bed6ece809e",
+  "bytes": 1310,
+  "count": 86,
+  "generated": "2026-12-18T19:14:15Z",
+  "source_revision": "3827073de351f199413113a0aa57ac1945be06f5",
+  "run_id": "50368947858",
+  "repository": "relaton/relaton-data-niso"
+}

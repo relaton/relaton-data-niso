@@ -97,13 +97,13 @@
 - :id:
     _type: pubid:niso:rp
     number: '24'
-    year: '2026'
-  :file: data/niso-rp-24-2026.yaml
+    year: '2019'
+  :file: data/niso-rp-24-2019.yaml
 - :id:
     _type: pubid:niso:rp
     number: '24'
-    year: '2019'
-  :file: data/niso-rp-24-2019.yaml
+    year: '2026'
+  :file: data/niso-rp-24-2026.yaml
 - :id:
     _type: pubid:niso:rp
     number: '25'
@@ -122,13 +122,13 @@
 - :id:
     _type: pubid:niso:rp
     number: '30'
-    year: '2023'
-  :file: data/niso-rp-30-2023.yaml
+    year: '2020'
+  :file: data/niso-rp-30-2020.yaml
 - :id:
     _type: pubid:niso:rp
     number: '30'
-    year: '2020'
-  :file: data/niso-rp-30-2020.yaml
+    year: '2023'
+  :file: data/niso-rp-30-2023.yaml
 - :id:
     _type: pubid:niso:rp
     number: '31'
@@ -505,11 +505,10 @@
       body: ANSI
     copublishers:
     - body: NISO
-    - body: LBC
     date_separator: "-"
     affirmation_kind: R
-    affirmation_year: '2018'
-  :file: data/ansi-niso-lbc-z39-78-2000-r2018.yaml
+    affirmation_year: '2010'
+  :file: data/ansi-niso-z39-78-2000-r2010.yaml
 - :id:
     _type: pubid:ansi:standard
     number: Z39.78
@@ -518,21 +517,11 @@
       body: ANSI
     copublishers:
     - body: NISO
+    - body: LBC
     date_separator: "-"
     affirmation_kind: R
-    affirmation_year: '2010'
-  :file: data/ansi-niso-z39-78-2000-r2010.yaml
-- :id:
-    _type: pubid:ansi:standard
-    number: Z39.83
-    part: '2'
-    year: '2012'
-    publisher:
-      body: ANSI
-    copublishers:
-    - body: NISO
-    date_separator: "-"
-  :file: data/ansi-niso-z39-83-2-2012.yaml
+    affirmation_year: '2018'
+  :file: data/ansi-niso-lbc-z39-78-2000-r2018.yaml
 - :id:
     _type: pubid:ansi:standard
     number: Z39.83
@@ -544,6 +533,17 @@
     - body: NISO
     date_separator: "-"
   :file: data/ansi-niso-z39-83-1-2012.yaml
+- :id:
+    _type: pubid:ansi:standard
+    number: Z39.83
+    part: '2'
+    year: '2012'
+    publisher:
+      body: ANSI
+    copublishers:
+    - body: NISO
+    date_separator: "-"
+  :file: data/ansi-niso-z39-83-2-2012.yaml
 - :id:
     _type: pubid:ansi:standard
     number: Z39.85
@@ -615,13 +615,13 @@
 - :id:
     _type: pubid:ansi:standard
     number: Z39.96
-    year: '2024'
+    year: '2021'
     publisher:
       body: ANSI
     copublishers:
     - body: NISO
     date_separator: "-"
-  :file: data/ansi-niso-z39-96-2024.yaml
+  :file: data/ansi-niso-z39-96-2021.yaml
 - :id:
     _type: pubid:ansi:standard
     number: Z39.96
@@ -635,13 +635,13 @@
 - :id:
     _type: pubid:ansi:standard
     number: Z39.96
-    year: '2021'
+    year: '2024'
     publisher:
       body: ANSI
     copublishers:
     - body: NISO
     date_separator: "-"
-  :file: data/ansi-niso-z39-96-2021.yaml
+  :file: data/ansi-niso-z39-96-2024.yaml
 - :id:
     _type: pubid:ansi:standard
     number: Z39.98
