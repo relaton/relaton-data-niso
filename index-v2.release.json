@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "94aa6cefa841b1cc25d57b7b192854c08cd5b7bbdc0114748c411bed6ece809e",
-  "bytes": 1310,
+  "sha256": "f62be42d792adece2f7312f835344963f22b6aa8bb202fcad05311f44a85ce52",
+  "bytes": 1258,
   "count": 86,
-  "generated": "2026-12-18T19:14:15Z",
-  "source_revision": "3827073de351f199413113a0aa57ac1945be06f5",
-  "run_id": "50368947858",
+  "generated": "2026-12-25T20:04:51Z",
+  "source_revision": "291e125ff86e4e886de2e2eae971d1e662dc54dc",
+  "run_id": "51840640930",
   "repository": "relaton/relaton-data-niso"
 }
