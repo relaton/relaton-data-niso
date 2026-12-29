@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-niso",
   "workflow": "Crawler",
-  "run_id": "52412474417",
+  "run_id": "52617758368",
   "run_attempt": "1",
-  "source_revision": "df1b35396294df0997805903d86137a98d228871",
+  "source_revision": "6ac9c195c1f0dc88fdee8f8a8d017de38cb72c66",
   "crawler": "bundle exec relaton-fetch niso",
-  "crawled_at": "2026-12-28T23:56:52Z"
+  "crawled_at": "2026-12-29T21:30:20Z"
 }
